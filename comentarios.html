@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comentarios - ReinaldoTemp</title>
+  <link rel="shortcut icon" href="download (1).jfif" type="image/x-icon">
+  <link rel="stylesheet" href="Primera.css">
+</head>
+<body>
+  <header>
+    <h2>ReinaldoTemp</h2>
+    <nav>
+      <a href="index.html">Iniciar sesion</a>
+      <a href="inicio.html">Inicio</a>
+      <a href="temperatura.html">Temperatura</a>
+      <a href="comentarios.html">Comentarios</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="tarjeta">
+      <h1>Comentarios</h1>
+      <p>Escribe tu opinion sobre la pagina.</p>
+
+      <form onsubmit="Validar(event)">
+        <label>Nombre</label>
+        <input type="text" placeholder="Tu nombre">
+
+        <label>Comentario</label>
+        <textarea placeholder="Escribe tu comentario"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <script src="comentarios.js"></script>
+  <footer class="a">©Todos los derechos reservados</footer>
+</body>
+</html>
